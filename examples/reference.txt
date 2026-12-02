@@ -1,0 +1,3 @@
+Employees can request 20 days of paid leave per year.
+Leave requests must be submitted at least 5 days in advance.
+Unused leave cannot be carried forward to the next year.
